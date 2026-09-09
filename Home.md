@@ -6,8 +6,20 @@ Progetto d'esame per il corso di Informatica per la Comunicazione Digitale (Univ
 
 Il gioco si sviluppa come un'avventura narrativa ed esplorativa arricchita da meccaniche RPG classiche, strutturata sui seguenti pilastri:
 
-* **Progressione su 7 Piani:** L'esplorazione procedurale si articola su sette livelli sequenziali, che rappresentano l'ascesa purificatrice (o la discesa) dell'entità spettrale.
-* **Sistema di Karma e Scelte Morali:** Le decisioni del giocatore (es. affrontare i rimorsi o fuggire sacrificando punti Karma) influenzano direttamente l'esito finale della partita.
-* **Combattimento Emotivo:** Sistema a turni in cui il giocatore deve sfruttare specifiche "Virtù" (Pazienza, Coraggio, Perdono) per contrastare l'aura emotiva del nemico (Rabbia, Paura, Colpa).
-* **Anomalie:** Eventi casuali generati durante le battaglie (es. "Patto con l'Ignoto") che costringono a scelte di rischio/ricompensa istantanee.
-* **Dannazione Ciclica:** Se il giocatore raggiunge l'ultimo piano con un Karma insufficiente, il gioco si riavvia in un loop infinito. Il personaggio conserva il livello e i ricordi sbloccati, ma i nemici scalano di difficoltà.
+* **Progressione su 7 Piani:** l'esplorazione procedurale si articola su sette livelli sequenziali, che rappresentano l'ascesa purificatrice (o la discesa) dell'entità spettrale.
+* **Movement System:** movimento fluido da tastiera (W, A, S, D / Frecce), vincolato entro i limiti esplorabili di ogni stanza.
+* **Generazione procedurale:** calcolo stocastico delle posizioni di spawn di boss e frammenti, con controlli anti-sovrapposizione tra le due entità.
+* **Sistema di Karma e Scelte Morali:** le decisioni del giocatore (es. affrontare i rimorsi o fuggire sacrificando punti Karma) influenzano direttamente l'esito finale della partita.
+* **Combattimento "Emotivo":** sistema a turni in cui il giocatore deve sfruttare specifiche "Virtù" (Pazienza, Coraggio, Perdono) per contrastare l'aura emotiva del nemico (Rabbia, Paura, Colpa).
+* **Anomalie:** eventi casuali generati durante le battaglie (es. "Patto con l'Ignoto") che costringono a scelte istantanee di rischio/ricompensa.
+* **Zainetto Spirituale:** inventario per la raccolta dei frammenti di lore. Il ritrovo di una memoria già nota innesca una *Risonanza Spirituale* che cura il giocatore invece di aggiungere un duplicato.
+* **Persistenza JSON:** salvataggio e caricamento automatico delle statistiche del giocatore, incluso il piano raggiunto, per riprendere la partita esattamente dove interrotta.
+* **Dannazione Ciclica:** se il giocatore raggiunge l'ultimo piano con un Karma insufficiente, il gioco si riavvia in un loop. Il personaggio conserva livello, statistiche e ricordi sbloccati, ma i nemici scalano di difficoltà a ogni ciclo.
+
+## Indice della Wiki
+
+* [Responsabilità Individuate](Responsabilita-Individuate) — l'architettura MVC del progetto.
+* [Classi e Interfacce Principali](Classi-e-Interfacce-Principali) — ogni classe con la relativa responsabilità.
+* [Persistenza dei Dati](Persistenza-dei-Dati) — organizzazione dei dati e meccanismo di salvataggio.
+* [Meccanismi di Estensione Futura](Meccanismi-di-Estensione-Futura) — come il progetto è predisposto per nuove piattaforme.
+* [Utilizzo Intelligenza Artificiale](Utilizzo-Intelligenza-Artificiale) — dichiarazione dettagliata d'uso dell'AI.
