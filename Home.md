@@ -18,8 +18,8 @@ Il gioco si sviluppa come un'avventura narrativa ed esplorativa arricchita da me
 
 ## Indice della Wiki
 
-* [[Responsabilità Individuate](https://github.com/iRqven/progetto-rpg-129543/wiki/Responsabilita%E2%80%90Individuate)](https://github.com/iRqven/progetto-rpg-129543/wiki/Responsabilita%E2%80%90Individuate) — l'architettura MVC del progetto.
-* [[Classi e Interfacce Principali](https://github.com/iRqven/progetto-rpg-129543/wiki/Classi%E2%80%90e%E2%80%90Interfacce%E2%80%90Principali)](https://github.com/iRqven/progetto-rpg-129543/wiki/Classi%E2%80%90e%E2%80%90Interfacce%E2%80%90Principali) — ogni classe con la relativa responsabilità.
-* [[Persistenza dei Dati](https://github.com/iRqven/progetto-rpg-129543/wiki/Persistenza%E2%80%90dei%E2%80%90Dati)](https://github.com/iRqven/progetto-rpg-129543/wiki/Persistenza%E2%80%90dei%E2%80%90Dati) — organizzazione dei dati e meccanismo di salvataggio.
-* [[Meccanismi di Estensione Futura](https://github.com/iRqven/progetto-rpg-129543/wiki/Meccanismi%E2%80%90di%E2%80%90Estensione%E2%80%90Futura)](https://github.com/iRqven/progetto-rpg-129543/wiki/Meccanismi%E2%80%90di%E2%80%90Estensione%E2%80%90Futura) — come il progetto è predisposto per nuove piattaforme.
-* [[Utilizzo Intelligenza Artificiale](https://github.com/iRqven/progetto-rpg-129543/wiki/Utilizzo%E2%80%90Intelligenza%E2%80%90Artificiale)](https://github.com/iRqven/progetto-rpg-129543/wiki/Utilizzo%E2%80%90Intelligenza%E2%80%90Artificiale) — dichiarazione dettagliata d'uso dell'AI.
+* [[Classi e Interfacce Principali|Classi‐e‐Interfacce‐Principali]]
+* [[Meccanismi di Estensione Futura|Meccanismi‐di‐Estensione‐Futura]]
+* [[Persistenza dei Dati|Persistenza‐dei‐Dati]]
+* [[Responsabilità Individuate|Responsabilita‐Individuate]]
+* [[Utilizzo Intelligenza Artificiale|Utilizzo‐Intelligenza‐Artificiale]]
