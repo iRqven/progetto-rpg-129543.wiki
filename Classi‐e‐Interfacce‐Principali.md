@@ -22,7 +22,7 @@ Stato di gioco puro, senza alcuna dipendenza da JavaFX.
 | `Room` | Stanza esplorabile: gestione interazioni, punti di spawn e configurazione. |
 | `RoomConfig` | Record con i dati accessori di una stanza (asset porta, sfondo, frammento, memorie). |
 | `RoomFactory` | Costruzione procedurale delle sette stanze con le rispettive sfide e testi. |
-| `SpawnPositionGenerator` | Calcolo delle coordinate stocastiche sicure per NPC e frammenti. |
+| `SpawnPositionGenerator` | Calcolo delle coordinate casuali sicure per NPC e frammenti. |
 | `GameState` | Tracciamento della stanza corrente e avanzamento progressivo tra i piani. |
 | `CombatChallenge` | Implementazione di `Challenge` per gli scontri contro i boss. |
 | `NarrativeChallenge` | Implementazione di `Challenge` per i dialoghi narrativi e gli indizi. |
@@ -36,7 +36,7 @@ Logica di dominio (fisica, regole, navigazione), disaccoppiata dalla UI.
 | `GameController` | Fisica del giocatore, movimento e rilevamento delle collisioni. |
 | `BattleController` | Orchestrazione del flusso di combattimento (turni, vittoria, sconfitta). |
 | `BattleEngine` | Regole di combattimento matematiche: calcolo danni, cure e Volontà. |
-| `AnomalieEngine` | Logica stocastica degli eventi imprevisti durante la battaglia. |
+| `AnomalieEngine` | Logica casuale degli eventi imprevisti durante la battaglia. |
 | `AnomalyType` | Enum delle tipologie di anomalia attivabili. |
 | `AnomalyOutcome` | Record con l'esito dell'applicazione di una scelta su un'anomalia. |
 | `BattleTurnOutcome` | Record con l'esito di un turno di combattimento standard. |
