@@ -8,7 +8,7 @@ Il gioco si sviluppa come un'avventura narrativa ed esplorativa arricchita da me
 
 * **Progressione su 7 Piani:** l'esplorazione procedurale si articola su sette livelli sequenziali, che rappresentano l'ascesa purificatrice (o la discesa) dell'entità spettrale.
 * **Movement System:** movimento fluido da tastiera (W, A, S, D / Frecce), vincolato entro i limiti esplorabili di ogni stanza.
-* **Generazione procedurale:** calcolo stocastico delle posizioni di spawn di boss e frammenti, con controlli anti-sovrapposizione tra le due entità.
+* **Generazione procedurale:** calcolo casuale delle posizioni di spawn di boss e frammenti, con controlli anti-sovrapposizione tra le due entità.
 * **Sistema di Karma e Scelte Morali:** le decisioni del giocatore (es. affrontare i rimorsi o fuggire sacrificando punti Karma) influenzano direttamente l'esito finale della partita.
 * **Combattimento Emotivo:** sistema a turni in cui il giocatore deve sfruttare specifiche "Virtù" (Pazienza, Coraggio, Perdono) per contrastare l'aura emotiva del nemico (Rabbia, Paura, Colpa).
 * **Anomalie:** eventi casuali generati durante le battaglie (es. "Patto con l'Ignoto") che costringono a scelte istantanee di rischio/ricompensa.
